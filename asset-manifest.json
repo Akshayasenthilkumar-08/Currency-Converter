@@ -1,15 +1,15 @@
 {
   "files": {
     "main.css": "/Currency-Converter/static/css/main.1e06ec29.css",
-    "main.js": "/Currency-Converter/static/js/main.f02992af.js",
+    "main.js": "/Currency-Converter/static/js/main.1c5e4945.js",
     "static/js/453.fb66f43f.chunk.js": "/Currency-Converter/static/js/453.fb66f43f.chunk.js",
     "index.html": "/Currency-Converter/index.html",
     "main.1e06ec29.css.map": "/Currency-Converter/static/css/main.1e06ec29.css.map",
-    "main.f02992af.js.map": "/Currency-Converter/static/js/main.f02992af.js.map",
+    "main.1c5e4945.js.map": "/Currency-Converter/static/js/main.1c5e4945.js.map",
     "453.fb66f43f.chunk.js.map": "/Currency-Converter/static/js/453.fb66f43f.chunk.js.map"
   },
   "entrypoints": [
     "static/css/main.1e06ec29.css",
-    "static/js/main.f02992af.js"
+    "static/js/main.1c5e4945.js"
   ]
 }
