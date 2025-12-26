@@ -1,15 +1,13 @@
 {
   "files": {
-    "main.css": "/Currency-Converter/static/css/main.1e06ec29.css",
-    "main.js": "/Currency-Converter/static/js/main.1c5e4945.js",
-    "static/js/453.fb66f43f.chunk.js": "/Currency-Converter/static/js/453.fb66f43f.chunk.js",
+    "main.css": "/Currency-Converter/static/css/main.07fb302c.css",
+    "main.js": "/Currency-Converter/static/js/main.e33bdab4.js",
     "index.html": "/Currency-Converter/index.html",
-    "main.1e06ec29.css.map": "/Currency-Converter/static/css/main.1e06ec29.css.map",
-    "main.1c5e4945.js.map": "/Currency-Converter/static/js/main.1c5e4945.js.map",
-    "453.fb66f43f.chunk.js.map": "/Currency-Converter/static/js/453.fb66f43f.chunk.js.map"
+    "main.07fb302c.css.map": "/Currency-Converter/static/css/main.07fb302c.css.map",
+    "main.e33bdab4.js.map": "/Currency-Converter/static/js/main.e33bdab4.js.map"
   },
   "entrypoints": [
-    "static/css/main.1e06ec29.css",
-    "static/js/main.1c5e4945.js"
+    "static/css/main.07fb302c.css",
+    "static/js/main.e33bdab4.js"
   ]
 }
